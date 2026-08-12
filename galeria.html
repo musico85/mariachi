@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería Mariachis</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body onload="addTabFocus()">
+
+<a class="skip" href="#main">Saltar al contenido principal</a>
+
+<header>
+    <h1>🇲🇽 Galería Mexicana</h1>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="historia.html">Historia</a></li>
+            <li><a href="galeria.html">Galería</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main id="main">
+
+    <h2>Instrumentos Mexicanos y tradición</h2>
+
+    <div id="message">
+        Pase el ratón por encima de una imagen para mostrarla aquí
+    </div>
+
+    <div class="galeria">
+
+        <div>
+            <img src="images/mariachi1.png"
+            alt="Grupo de mariachi"
+            onmouseover="showProperties(this)"
+            onmouseleave="undo()"
+            onfocus="showProperties(this)"
+            onblur="undo()">
+        </div>
+
+        <div>
+           <img src="images/mariachi2.jpg"
+            alt="Mariachi interpretando música tradicional"
+            onmouseover="showProperties(this)"
+            onmouseleave="undo()"
+            onfocus="showProperties(this)"
+            onblur="undo()">
+        </div>
+
+        <div>
+            <img src="images/mariachi3.jpg"
+            alt="Músicos de mariachi con instrumentos"
+            onmouseover="showProperties(this)"
+            onmouseleave="undo()"
+            onfocus="showProperties(this)"
+            onblur="undo()">
+        </div>
+
+        <div>
+            <img src="images/mariachi4.jpg"
+            alt="Presentación de un grupo de mariachi"
+            onmouseover="showProperties(this)"
+            onmouseleave="undo()"
+            onfocus="showProperties(this)"
+            onblur="undo()">
+        </div>
+
+        <div>
+            <img src="images/mariachi5.jpg"
+            alt="Instrumento musicale del mariachi"
+            onmouseover="showProperties(this)"
+            onmouseleave="undo()"
+            onfocus="showProperties(this)"
+            onblur="undo()">
+        </div>
+        <div>
+            <img src="images/mariachi6.jpg"
+            alt="Instrumentos musicales del mariachi"
+            onmouseover="showProperties(this)"
+            onmouseleave="undo()"
+            onfocus="showProperties(this)"
+            onblur="undo()">
+        </div>
+
+    </div>
+
+</main>
+
+<footer>
+    <p>Galería de la cultura Mexicana</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
